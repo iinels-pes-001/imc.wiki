@@ -6,7 +6,7 @@ Essa wiki dedica-se a disciplina "Fundamentos de Programação e Engenharia de S
 
 #### 0. IINELS-PES-001
 
-- :dart: [Quadro Kanban do projeto] 
+- :dart: [Quadro kanban do projeto] 
 - :fire: [Issues do projeto]
 
 [Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
