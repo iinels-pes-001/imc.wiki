@@ -4,6 +4,14 @@ Essa wiki dedica-se a disciplina "Fundamentos de Programação e Engenharia de S
 
 ## Sumário
 
+#### 0. IINELS-PES-001
+
+- :dart: [Quadro Kanban do projeto] 
+- :fire: [Issues do projeto]
+
+[Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
+[Issues do projeto]: https://github.com/alexaquino/IINELS-PES-001/issues
+
 #### [1. Exercício 1 - Cálculo IMC]
 
 * 1.1 Descrição e requisitos do projetos
