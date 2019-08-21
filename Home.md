@@ -4,3 +4,6 @@ Essa wiki dedica-se a disciplina "Fundamentos de Programação e Engenharia de S
 
 #### [1. Exercício 1 - IMC]
 #### [2. Exercício 2 - Descriminação de Estímulos Auditivos]
+
+
+[1. Exercício 1 - IMC]: http://slashdot.org
