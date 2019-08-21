@@ -9,8 +9,11 @@ Essa wiki dedica-se a disciplina "Fundamentos de Programação e Engenharia de S
 - :dart: [Quadro kanban do projeto] 
 - :fire: [Issues do projeto]
 
+- :rocket: [Scrum em 9 minutos]
+
 [Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
 [Issues do projeto]: https://github.com/alexaquino/IINELS-PES-001/issues
+[Scrum em 9 minutos]: https://www.youtube.com/watch?time_continue=3&v=XfvQWnRgxG0
 
 #### [1. Exercício 1 - Cálculo IMC]
 
