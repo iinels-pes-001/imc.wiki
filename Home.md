@@ -3,10 +3,7 @@
 
 # iMC - Tarefa 1 
 
-Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação e Engenharia de Software (2019.2)" do Programa de Pós-Graduação em Neuroengenharia do Instituto Internacional de Neurociências Edmond e Lily Safra - IIN-ELS.
-
-O **iMC** é uma aplicação para o cálculo de Índice de Massa Corpórea (IMC). O IMC é uma medida internacional usada para calcular se uma pessoa está no peso ideal, sendo considerado: `Muito abaixo do peso:` quando o indivíduo obtém um imc abaixo de 17; `Abaixo do peso:` quando o indivíduo obtém um imc entre 17 e 18,49; `Peso normal:` quando o indivíduo obtém um imc entre 18,5 e 24,99; `Acima do peso:` quando o indivíduo obtém um imc entre 25 e 29,99; `Obesidade I:` quando o indivíduo obtém um imc entre 30 e 34,99; 
-`Obesidade II (severa):` quando o indivíduo obtém um imc entre 35 e 39,99; `Obesidade III (mórbida)` quando o indivíduo obtém um imc acima de 40.
+Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação e Engenharia de Software (2019.2)" do Programa de Pós-Graduação em Neuroengenharia do Instituto Internacional de Neurociências Edmond e Lily Safra - IIN-ELS. O **iMC** é uma aplicação para o cálculo de Índice de Massa Corpórea (IMC). O IMC é uma medida internacional usada para calcular se uma pessoa está no peso ideal.
 
 <img src="https://img.shields.io/static/v1.svg?style=flat-square&label=PYTHON&message=3.7.4&color=blue"/>
 <img src="https://img.shields.io/static/v1.svg?style=flat-square&label=VSCODE&message=1.37.1&color=green"/>
