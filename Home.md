@@ -11,27 +11,22 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 
 <br>
 
-***
-:dart: [Quadro kanban do projeto] :fire: [Issues do projeto] :rocket: [Scrum em 9 minutos]
-:computer: [Git - guia prático] :beetle: [VSCode] :video_game: [Git + VSCode] :snake: [Python]
-***
+## Links Úteis
+- :dart: [Quadro kanban do projeto] 
+- :fire: [Issues do projeto] 
+- :rocket: [Scrum em 9 minutos]
+- :computer: [Git - guia prático] 
+- :beetle: [VSCode] 
+- :video_game: [Git + VSCode] :snake: [Python]
 
-[Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
-[Issues do projeto]: https://github.com/alexaquino/IINELS-PES-001/issues
-[Scrum em 9 minutos]: https://www.youtube.com/watch?time_continue=3&v=XfvQWnRgxG0
-[Git - guia prático]: https://rogerdudler.github.io/git-guide/index.pt_BR.html
-[VSCode]: https://code.visualstudio.com/
-[Git + VSCode]: https://code.visualstudio.com/docs/editor/versioncontrol
-[Python]: https://www.python.org/
-
-#### [1. iMC - Exercício 1]
+## [1. iMC - Exercício 1]
 
 * 1.1 Descrição e requisitos do projetos
 * 1.2 Como executar o projeto
 * 1.3 Como utilizar o projeto
 * 1.4 Como adicionar novas funcionalidades ao projeto
  
-#### [2. Funções Incorporadas]
+## [2. Funções Incorporadas]
 
 * 2.1 calcularIndiceMassaCorporal
 * 2.2 isMuitoAbaixoPeso
@@ -40,14 +35,19 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 * 2.5 isAcimaPeso
 * 2.6 isMuitoAcimaPeso
 
-#### [3. Diagramas]
+## [3. Diagramas]
 
 * 3.1 BPMN
 
-***
-[Home]  |  [1. iMC - Exercício 1]  |  [2. Funções Incorporadas]
-
 <!-- Links -->
+
+[Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
+[Issues do projeto]: https://github.com/alexaquino/IINELS-PES-001/issues
+[Scrum em 9 minutos]: https://www.youtube.com/watch?time_continue=3&v=XfvQWnRgxG0
+[Git - guia prático]: https://rogerdudler.github.io/git-guide/index.pt_BR.html
+[VSCode]: https://code.visualstudio.com/
+[Git + VSCode]: https://code.visualstudio.com/docs/editor/versioncontrol
+[Python]: https://www.python.org/
 [Home]: https://github.com/iinels-pes-001/imc/wiki/Home
 [1. iMC - Exercício 1]: https://github.com/iinels-pes-001/imc/wiki/1.-iMC
 [2. Funções Incorporadas]: https://github.com/iinels-pes-001/imc/wiki/2.-Fun%C3%A7%C3%B5es-Incorporadas
