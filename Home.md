@@ -17,7 +17,8 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 - :rocket: [Scrum em 9 minutos]
 - :computer: [Git - guia prático] 
 - :beetle: [VSCode] 
-- :video_game: [Git + VSCode] :snake: [Python]
+- :video_game: [Git + VSCode] 
+- :snake: [Python]
 
 ## [1. iMC - Exercício 1]
 
