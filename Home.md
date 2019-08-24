@@ -11,17 +11,10 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 
 <br>
 
-## Sumário
-
-#### 0. Links úteis
-
-- :dart: [Quadro kanban do projeto] 
-- :fire: [Issues do projeto]
-- :rocket: [Scrum em 9 minutos]
-- :computer: [Git - guia prático]
-- :beetle: [VSCode]
-- :video_game: [Git + VSCode]
-- :snake: [Python]
+***
+:dart: [Quadro kanban do projeto] :fire: [Issues do projeto] :rocket: [Scrum em 9 minutos]
+:computer: [Git - guia prático] :beetle: [VSCode] :video_game: [Git + VSCode] :snake: [Python]
+***
 
 [Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
 [Issues do projeto]: https://github.com/alexaquino/IINELS-PES-001/issues
