@@ -40,6 +40,12 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 
 * 3.1 BPMN
 
+## [4. Histórico de versões]
+
+* 4.1 iMC v1.0.0
+* 4.2 iMC v2.0.0
+* 4.3 iMC v2.1.0
+
 <!-- Links -->
 
 [Quadro kanban do projeto]: https://github.com/alexaquino/IINELS-PES-001/projects/1
@@ -53,3 +59,4 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 [1. iMC - Exercício 1]: https://github.com/iinels-pes-001/imc/wiki/1.-iMC
 [2. Funções Incorporadas]: https://github.com/iinels-pes-001/imc/wiki/2.-Fun%C3%A7%C3%B5es-Incorporadas
 [3. Diagramas]: https://github.com/iinels-pes-001/imc/wiki/3.-Diagramas
+[4. Histórico de versões]: https://github.com/iinels-pes-001/imc/wiki/4.-Versoes
