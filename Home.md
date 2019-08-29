@@ -27,7 +27,7 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 * 1.3 Como utilizar o projeto
 * 1.4 Como adicionar novas funcionalidades ao projeto
  
-## [2. Funções Incorporadas]
+## [2. Funções do Módulo imc]
 
 * 2.1 calcularIndiceMassaCorporal
 * 2.2 isMuitoAbaixoPeso
