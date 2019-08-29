@@ -1,7 +1,7 @@
 <img align="right" hspace="20" src="https://img.shields.io/badge/IMC-v1.0.0-green.svg?style=flat-square"/>
 
 
-# iMC - Tarefa 1 
+# iMC - Exercício 1 
 
 Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação e Engenharia de Software (2019.2)" do Programa de Pós-Graduação em Neuroengenharia do Instituto Internacional de Neurociências Edmond e Lily Safra - IIN-ELS. O **iMC** é uma aplicação para o cálculo de Índice de Massa Corpórea (IMC). O IMC é uma medida internacional usada para calcular se uma pessoa está no peso ideal.
 
