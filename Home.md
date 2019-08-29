@@ -27,7 +27,7 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 * 1.3 Como utilizar o projeto
 * 1.4 Como adicionar novas funcionalidades ao projeto
  
-## [2. Funções Incorporadas] 
+## [2. Funções do módulo imc]
 
 * 2.1 calcularIndiceMassaCorporal
 * 2.2 isMuitoAbaixoPeso
@@ -57,6 +57,6 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
 [Python]: https://www.python.org/
 [Home]: https://github.com/iinels-pes-001/imc/wiki/Home
 [1. iMC - Exercício 1]: https://github.com/iinels-pes-001/imc/wiki/1.-iMC
-[2. Funções Incorporadas]: https://github.com/iinels-pes-001/imc/wiki/2.-Fun%C3%A7%C3%B5es-Incorporadas
+[2. Funções do módulo imc]: https://github.com/iinels-pes-001/imc/wiki/2.-Fun%C3%A7%C3%B5es-do-m%C3%B3dulo-imc
 [3. Diagramas]: https://github.com/iinels-pes-001/imc/wiki/3.-Diagramas
 [4. Histórico de versões]: https://github.com/iinels-pes-001/imc/wiki/4.-Histórico-de-Versões
