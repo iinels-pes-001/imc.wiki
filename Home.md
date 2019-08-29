@@ -29,12 +29,12 @@ Essa wiki dedica-se a tarefa 1 (IMC) da disciplina "Fundamentos de Programação
  
 ## [2. Funções do módulo imc]
 
-* 2.1 calcularIndiceMassaCorporal
-* 2.2 isMuitoAbaixoPeso
-* 2.3 isAbaixoPeso
-* 2.4 isPesoNormal
-* 2.5 isAcimaPeso
-* 2.6 isMuitoAcimaPeso
+* 2.1 calcular_indice_massa_corporal
+* 2.2 is_muito_abaixo_peso
+* 2.3 is_abaixo_peso
+* 2.4 is_peso_normal
+* 2.5 is_acima_peso
+* 2.6 is_muito_acima_peso
 
 ## [3. Diagramas]
 
